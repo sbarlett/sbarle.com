@@ -39,7 +39,7 @@ export const profiles: Record<Locale, Profile> = {
     description:
       "Frontend Engineer en La Plata, Argentina. Web y mobile con React, Next.js, React Native y TypeScript.",
     intro: {
-      start: "Frontend Engineer al que le gusta construir cosas, probar ideas raras y ",
+      start: "Frontend Engineer. Me gusta construir cosas, probar ideas raras y ",
       trigger: "ver qué pasa",
       end: ".",
     },
@@ -117,7 +117,7 @@ export const profiles: Record<Locale, Profile> = {
     description:
       "Frontend Engineer in La Plata, Argentina. Web and mobile with React, Next.js, React Native and TypeScript.",
     intro: {
-      start: "Frontend Engineer who enjoys building things, trying weird ideas, and ",
+      start: "Frontend Engineer. I enjoy building things, trying weird ideas, and ",
       trigger: "seeing what happens",
       end: ".",
     },
