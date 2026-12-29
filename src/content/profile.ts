@@ -1,0 +1,187 @@
+import type { FigureName } from "@/lib/figures/figures";
+
+export type Locale = "es" | "en";
+
+export type Entry = {
+  name: string;
+  tag: string;
+  details: string[];
+  url?: string;
+};
+
+export type Section = {
+  title: string;
+  entries: Entry[];
+};
+
+export type Profile = {
+  htmlLang: string;
+  path: string;
+  title: string;
+  description: string;
+  intro: { start: string; trigger: string; end: string };
+  about: string;
+  figureNames: Record<FigureName, string>;
+  sections: Section[];
+  contactTitle: string;
+  cityLabel: string;
+  otherLocale: { label: string; path: string; lang: Locale };
+};
+
+const LONCHO_URL = "https://lonchorandazzo.com";
+const MOBBE_URL = "https://mobbe.app";
+
+export const profiles: Record<Locale, Profile> = {
+  es: {
+    htmlLang: "es-AR",
+    path: "/",
+    title: "Santiago Barletta · Frontend Engineer",
+    description:
+      "Frontend Engineer en La Plata, Argentina. Web y mobile con React, Next.js, React Native y TypeScript.",
+    intro: {
+      start: "Frontend Engineer al que le gusta construir cosas, probar ideas raras y ",
+      trigger: "ver qué pasa",
+      end: ".",
+    },
+    about:
+      "+5 años construyendo productos digitales con React, Next.js, React Native y TypeScript. Autodidacta, con ganas de seguir aprendiendo y construyendo.",
+    figureNames: {
+      initials: "Los cubitos formaron las letras SB",
+      mate: "Los cubitos formaron un mate",
+      racket: "Los cubitos formaron una raqueta de pádel",
+      dumbbell: "Los cubitos formaron una mancuerna",
+      snitch: "Los cubitos formaron una snitch que se escapa",
+      glasses: "Los cubitos formaron unos anteojos con un rayo",
+    },
+    sections: [
+      {
+        title: "Trabajo",
+        entries: [
+          {
+            name: "PPI",
+            tag: "2025 – hoy",
+            details: [
+              "Broker de inversiones. Trabajo tanto en su producto web como en el mobile.",
+              "Rediseño de la home, carteras recomendadas, perfil del inversor, rediseño de Mercado, Colecciones y login con biometría, entre otras funcionalidades.",
+              "También formé parte de la migración completa de la app mobile a React\u00a0Native\u00a0+\u00a0Expo\u00a0+\u00a0TypeScript.",
+            ],
+          },
+          {
+            name: "Puntospoint",
+            tag: "2024 – 2025",
+            details: [
+              "Plataformas de fidelización y beneficios para empresas como Falabella, Cinemark y Tostao, y dashboards para que siguieran sus métricas comerciales.",
+            ],
+          },
+          {
+            name: "NTT DATA",
+            tag: "2021 – 2024",
+            details: [
+              "Mi Movistar (B2B y B2C), como parte del equipo de facturación y pagos, en funcionalidades usadas por cientos de miles de usuarios.",
+            ],
+          },
+        ],
+      },
+      {
+        title: "Proyectos",
+        entries: [
+          {
+            name: "Mobbe",
+            tag: "Side project",
+            url: MOBBE_URL,
+            details: [
+              "App de entrenamiento y nutrición que crea tu rutina con IA, en App Store y Google Play, en 174 países y 3 idiomas. Stack: React Native, Expo y Supabase.",
+            ],
+          },
+          {
+            name: "Loncho Randazzo",
+            tag: "Independiente",
+            url: LONCHO_URL,
+            details: [
+              "Tienda online de un entrenador, con Next.js, pagos nacionales e internacionales y el panel interno para administrarla. La app mobile ya está creada y en pruebas. También nos encargamos de la distribución: redes, anuncios, SEO y mails.",
+            ],
+          },
+        ],
+      },
+    ],
+    contactTitle: "Contacto",
+    cityLabel: "en La Plata",
+    otherLocale: { label: "English", path: "/en", lang: "en" },
+  },
+  en: {
+    htmlLang: "en",
+    path: "/en",
+    title: "Santiago Barletta · Frontend Engineer",
+    description:
+      "Frontend Engineer in La Plata, Argentina. Web and mobile with React, Next.js, React Native and TypeScript.",
+    intro: {
+      start: "Frontend Engineer who enjoys building things, trying weird ideas, and ",
+      trigger: "seeing what happens",
+      end: ".",
+    },
+    about:
+      "5+ years building digital products with React, Next.js, React Native, and TypeScript. Self-taught, eager to keep learning and building.",
+    figureNames: {
+      initials: "The little cubes formed the letters SB",
+      mate: "The little cubes formed a mate gourd",
+      racket: "The little cubes formed a padel racket",
+      dumbbell: "The little cubes formed a dumbbell",
+      snitch: "The little cubes formed a snitch that gets away",
+      glasses: "The little cubes formed glasses with a lightning bolt",
+    },
+    sections: [
+      {
+        title: "Work",
+        entries: [
+          {
+            name: "PPI",
+            tag: "2025 – now",
+            details: [
+              "Investment broker. I work on both its web and mobile products.",
+              "Home redesign, recommended portfolios, investor profile, Market redesign, Collections, and biometric login, among other features.",
+              "I was also part of the full migration of the mobile app to React\u00a0Native\u00a0+\u00a0Expo\u00a0+\u00a0TypeScript.",
+            ],
+          },
+          {
+            name: "Puntospoint",
+            tag: "2024 – 2025",
+            details: [
+              "Loyalty and rewards platforms for companies like Falabella, Cinemark, and Tostao, plus dashboards for them to follow their business metrics.",
+            ],
+          },
+          {
+            name: "NTT DATA",
+            tag: "2021 – 2024",
+            details: [
+              "Mi Movistar (B2B and B2C), as part of the billing and payments team, on features used by hundreds of thousands of users.",
+            ],
+          },
+        ],
+      },
+      {
+        title: "Projects",
+        entries: [
+          {
+            name: "Mobbe",
+            tag: "Side project",
+            url: MOBBE_URL,
+            details: [
+              "Training and nutrition app that builds your routine with AI, on the App Store and Google Play, in 174 countries and 3 languages. Stack: React Native, Expo, and Supabase.",
+            ],
+          },
+          {
+            name: "Loncho Randazzo",
+            tag: "Independent",
+            url: LONCHO_URL,
+            details: [
+              "A trainer’s online store, with Next.js, domestic and international payments, plus the internal panel to run it. The mobile app is built and in testing. We also handle distribution: social media, ads, SEO and email.",
+            ],
+          },
+        ],
+      },
+    ],
+    contactTitle: "Contact",
+    cityLabel: "in La Plata",
+    otherLocale: { label: "Español", path: "/", lang: "es" },
+  },
+};

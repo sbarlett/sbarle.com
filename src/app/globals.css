@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-paper: #0a0a0a;
+  --color-ink: #ededed;
+  --color-soft: #a1a1a1;
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+}
+
+@utility dotted {
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: #7a7a7a;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.28em;
+  transition: text-decoration-color 200ms;
+
+  &:hover {
+    text-decoration-color: currentColor;
+  }
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+:where(a, button):focus-visible {
+  outline: 1px solid var(--color-ink);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+:where(button) {
+  cursor: pointer;
+}
+
+.score {
+  animation: score 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes score {
+  from {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+  60% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+    transform: translate(-50%, calc(-50% - 56px));
+  }
+}
