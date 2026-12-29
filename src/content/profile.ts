@@ -98,7 +98,9 @@ export const profiles: Record<Locale, Profile> = {
             tag: "Independiente",
             url: LONCHO_URL,
             details: [
-              "Tienda online de un entrenador, con Next.js, pagos nacionales e internacionales y el panel interno para administrarla. La app mobile ya está creada y en pruebas. También nos encargamos de la distribución: redes, anuncios, SEO y mails.",
+              "Tienda online de Loncho Randazzo, entrenador, con planes de entrenamiento y alimentación. Me encargué de construirla de punta a punta: diseño, web, venta de productos online, pagos nacionales e internacionales y panel interno para administrar la tienda y su contenido.",
+              "La app mobile ya está creada. También me encargo de toda la distribución de la tienda: redes, anuncios, SEO y mails.",
+              "Stack: Next.js, TypeScript, Tailwind CSS, Supabase, Mercado Pago, Whop, Cloudflare Workers, PostHog, React Native y Expo.",
             ],
           },
         ],
@@ -174,7 +176,9 @@ export const profiles: Record<Locale, Profile> = {
             tag: "Independent",
             url: LONCHO_URL,
             details: [
-              "A trainer’s online store, with Next.js, domestic and international payments, plus the internal panel to run it. The mobile app is built and in testing. We also handle distribution: social media, ads, SEO and email.",
+              "Online store for Loncho Randazzo, a trainer, with training and nutrition plans. I built it end to end: design, website, online product sales, domestic and international payments, and the internal panel to manage the store and its content.",
+              "The mobile app is already built. I also handle all of the store’s distribution: social media, ads, SEO and email.",
+              "Stack: Next.js, TypeScript, Tailwind CSS, Supabase, Mercado Pago, Whop, Cloudflare Workers, PostHog, React Native and Expo.",
             ],
           },
         ],
