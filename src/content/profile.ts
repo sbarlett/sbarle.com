@@ -90,7 +90,9 @@ export const profiles: Record<Locale, Profile> = {
             tag: "Side project",
             url: MOBBE_URL,
             details: [
-              "App de entrenamiento y nutrición que crea tu rutina con IA, en App Store y Google Play, en 174 países y 3 idiomas. Stack: React Native, Expo y Supabase.",
+              "App de entrenamiento y nutrición que crea tu rutina con IA y ajusta tu plan según tu progreso, disponible en App Store y Google Play, en 174 países y 3 idiomas.",
+              "Me encargué de construirla de punta a punta: diseño de producto, app móvil, backend y motor de IA, suscripciones, analítica, herramientas internas para gestionar la app y sus métricas, landing page y SEO, publicación en tiendas y adquisición (ASO y Apple Ads).",
+              "Stack: React Native, Expo, Supabase, Next.js, RevenueCat y PostHog.",
             ],
           },
           {
@@ -168,7 +170,9 @@ export const profiles: Record<Locale, Profile> = {
             tag: "Side project",
             url: MOBBE_URL,
             details: [
-              "Training and nutrition app that builds your routine with AI, on the App Store and Google Play, in 174 countries and 3 languages. Stack: React Native, Expo, and Supabase.",
+              "Training and nutrition app that builds your routine with AI and adjusts your plan as you progress, available on the App Store and Google Play, in 174 countries and 3 languages.",
+              "I built it end to end: product design, mobile app, backend and AI engine, subscriptions, analytics, internal tools to manage the app and its metrics, landing page and SEO, store releases, and acquisition (ASO and Apple Ads).",
+              "Stack: React Native, Expo, Supabase, Next.js, RevenueCat, and PostHog.",
             ],
           },
           {
