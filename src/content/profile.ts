@@ -95,7 +95,7 @@ export const profiles: Record<Locale, Profile> = {
           },
           {
             name: "Loncho Randazzo",
-            tag: "Independiente",
+            tag: "Side project",
             url: LONCHO_URL,
             details: [
               "Tienda online de Loncho Randazzo, entrenador, con planes de entrenamiento y alimentación. Me encargué de construirla de punta a punta: diseño, web, venta de productos online, pagos nacionales e internacionales y panel interno para administrar la tienda y su contenido.",
@@ -173,7 +173,7 @@ export const profiles: Record<Locale, Profile> = {
           },
           {
             name: "Loncho Randazzo",
-            tag: "Independent",
+            tag: "Side project",
             url: LONCHO_URL,
             details: [
               "Online store for Loncho Randazzo, a trainer, with training and nutrition plans. I built it end to end: design, website, online product sales, domestic and international payments, and the internal panel to manage the store and its content.",
