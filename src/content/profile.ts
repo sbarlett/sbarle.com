@@ -1,3 +1,6 @@
+import type { StaticImageData } from "next/image";
+import lonchoLogo from "@/assets/logos/loncho.webp";
+import mobbeLogo from "@/assets/logos/mobbe.webp";
 import type { FigureName } from "@/lib/figures/figures";
 
 export type Locale = "es" | "en";
@@ -7,6 +10,7 @@ export type Entry = {
   tag: string;
   details: string[];
   url?: string;
+  logo?: StaticImageData;
 };
 
 export type Section = {
@@ -44,7 +48,7 @@ export const profiles: Record<Locale, Profile> = {
       end: ".",
     },
     about:
-      "+5 años construyendo productos digitales con React, Next.js, React Native y TypeScript. Autodidacta, con ganas de seguir aprendiendo y construyendo.",
+      "+5 años construyendo productos web y mobile que usan cientos de miles de personas. Participo de todo el recorrido, desde entender el problema hasta verlo publicado, y armé mi propio flujo de trabajo con agentes de IA para poner el foco en el criterio y los trade-offs de cada solución. Autodidacta, con curiosidad y ganas de hacer.",
     figureNames: {
       initials: "Los cubitos formaron las letras SB",
       mate: "Los cubitos formaron un mate",
@@ -61,9 +65,8 @@ export const profiles: Record<Locale, Profile> = {
             name: "PPI",
             tag: "2025 – hoy",
             details: [
-              "Broker de inversiones. Trabajo tanto en su producto web como en el mobile.",
-              "Rediseño de la home, carteras recomendadas, perfil del inversor, rediseño de Mercado, Colecciones y login con biometría, entre otras funcionalidades.",
-              "También formé parte de la migración completa de la app mobile a React\u00a0Native\u00a0+\u00a0Expo\u00a0+\u00a0TypeScript.",
+              "Broker de inversiones. Desarrollo la web y la app para todos los inversores, con React, Next.js, React\u00a0Native y TypeScript.",
+              "Rediseño de la home y de la sección Mercado, carteras recomendadas, perfil del inversor y login con biometría y doble factor, entre otras funcionalidades.",
             ],
           },
           {
@@ -89,6 +92,7 @@ export const profiles: Record<Locale, Profile> = {
             name: "Mobbe",
             tag: "Side project",
             url: MOBBE_URL,
+            logo: mobbeLogo,
             details: [
               "App de entrenamiento y nutrición que crea tu rutina con IA y ajusta tu plan según tu progreso, disponible en App Store y Google Play, en 174 países y 3 idiomas.",
               "Me encargué de construirla de punta a punta: diseño de producto, app móvil, backend y motor de IA, suscripciones, analítica, herramientas internas para gestionar la app y sus métricas, landing page y SEO, publicación en tiendas y adquisición (ASO y Apple Ads).",
@@ -99,6 +103,7 @@ export const profiles: Record<Locale, Profile> = {
             name: "Loncho Randazzo",
             tag: "Side project",
             url: LONCHO_URL,
+            logo: lonchoLogo,
             details: [
               "Tienda online de Loncho Randazzo, entrenador, con planes de entrenamiento y alimentación. Me encargué de construirla de punta a punta: diseño, web, venta de productos online, pagos nacionales e internacionales y panel interno para administrar la tienda y su contenido.",
               "La app mobile ya está creada. También me encargo de toda la distribución de la tienda: redes, anuncios, SEO y mails.",
@@ -124,7 +129,7 @@ export const profiles: Record<Locale, Profile> = {
       end: ".",
     },
     about:
-      "5+ years building digital products with React, Next.js, React Native, and TypeScript. Self-taught, eager to keep learning and building.",
+      "5+ years building web and mobile products used by hundreds of thousands of people. I take part in the whole journey, from understanding the problem to seeing it live, and I built my own workflow with AI agents to focus on judgment and the trade-offs of each solution. Self-taught, curious, and eager to build.",
     figureNames: {
       initials: "The little cubes formed the letters SB",
       mate: "The little cubes formed a mate gourd",
@@ -141,9 +146,8 @@ export const profiles: Record<Locale, Profile> = {
             name: "PPI",
             tag: "2025 – now",
             details: [
-              "Investment broker. I work on both its web and mobile products.",
-              "Home redesign, recommended portfolios, investor profile, Market redesign, Collections, and biometric login, among other features.",
-              "I was also part of the full migration of the mobile app to React\u00a0Native\u00a0+\u00a0Expo\u00a0+\u00a0TypeScript.",
+              "Investment broker. I build the web and mobile apps for all its investors, with React, Next.js, React\u00a0Native, and TypeScript.",
+              "Home and Market redesign, recommended portfolios, investor profile, and login with biometrics and two-factor authentication, among other features.",
             ],
           },
           {
@@ -169,6 +173,7 @@ export const profiles: Record<Locale, Profile> = {
             name: "Mobbe",
             tag: "Side project",
             url: MOBBE_URL,
+            logo: mobbeLogo,
             details: [
               "Training and nutrition app that builds your routine with AI and adjusts your plan as you progress, available on the App Store and Google Play, in 174 countries and 3 languages.",
               "I built it end to end: product design, mobile app, backend and AI engine, subscriptions, analytics, internal tools to manage the app and its metrics, landing page and SEO, store releases, and acquisition (ASO and Apple Ads).",
@@ -179,6 +184,7 @@ export const profiles: Record<Locale, Profile> = {
             name: "Loncho Randazzo",
             tag: "Side project",
             url: LONCHO_URL,
+            logo: lonchoLogo,
             details: [
               "Online store for Loncho Randazzo, a trainer, with training and nutrition plans. I built it end to end: design, website, online product sales, domestic and international payments, and the internal panel to manage the store and its content.",
               "The mobile app is already built. I also handle all of the store’s distribution: social media, ads, SEO and email.",

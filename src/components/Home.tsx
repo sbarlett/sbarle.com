@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { ReactNode } from "react";
 import { Hero } from "@/components/Hero";
 import { LocalClock } from "@/components/LocalClock";
@@ -16,26 +17,36 @@ function HomeSection({ title, aside, children }: { title: string; aside?: ReactN
   );
 }
 
-function EntryItem({ name, tag, details, url }: Entry) {
+function EntryItem({ name, tag, details, url, logo }: Entry) {
   return (
-    <li>
-      <div className="flex items-baseline justify-between gap-6">
-        <h3>
-          {url ? (
-            <a href={url} target="_blank" rel="noreferrer" className="dotted">
-              {name}
-            </a>
-          ) : (
-            name
-          )}
-        </h3>
-        <p className="shrink-0 text-[13px] text-soft tabular-nums">{tag}</p>
+    <li className="flex gap-4">
+      {logo && (
+        <Image
+          src={logo}
+          alt=""
+          unoptimized
+          className="mt-0.5 size-10 shrink-0 rounded-lg ring-1 ring-white/15 sm:size-12 sm:rounded-[10px]"
+        />
+      )}
+      <div className="min-w-0 flex-1">
+        <div className="flex items-baseline justify-between gap-6">
+          <h3>
+            {url ? (
+              <a href={url} target="_blank" rel="noreferrer" className="dotted">
+                {name}
+              </a>
+            ) : (
+              name
+            )}
+          </h3>
+          <p className="shrink-0 text-[13px] text-soft tabular-nums">{tag}</p>
+        </div>
+        {details.map((detail) => (
+          <p key={detail} className="mt-1.5 max-w-[33rem] text-sm leading-[1.6] text-pretty text-soft">
+            {detail}
+          </p>
+        ))}
       </div>
-      {details.map((detail) => (
-        <p key={detail} className="mt-1.5 max-w-[33rem] text-sm leading-[1.6] text-pretty text-soft">
-          {detail}
-        </p>
-      ))}
     </li>
   );
 }
